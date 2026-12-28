@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#7cc4c0">
+<title>Word Picker</title>
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="words.css">
+</head>
+<body>
+<header class="hero"><a href="../index.html">All tools</a><h1>Word Picker</h1></header>
+<main>
+  <section aria-labelledby="words-h">
+    <div class="bar"><h2 id="words-h">Tap words you like</h2><button id="more" class="primary">New words</button></div>
+    <div id="words" class="words"></div>
+  </section>
+
+  <section class="tray" aria-labelledby="list-h">
+    <div class="bar"><h2 id="list-h">Your list</h2><button id="clear">Clear</button></div>
+    <p id="hint" class="muted"></p>
+    <ul id="list" class="list"></ul>
+    <div id="builder" hidden>
+      <output id="password" aria-label="Password"></output>
+      <div class="row options">
+        <button id="copy" class="primary">Copy</button>
+        <label>Between words
+          <select id="sep"><option value="-">hyphen</option><option value=" ">space</option><option value=".">period</option><option value="_">underscore</option><option value="">nothing</option></select>
+        </label>
+        <label><input type="checkbox" id="caps"> Capitals</label>
+        <label><input type="checkbox" id="digit"> Number</label>
+        <label><input type="checkbox" id="symbol"> Symbol</label>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="try-h">
+    <h2 id="try-h"><label for="practice">Practice typing it</label></h2>
+    <div class="practice">
+      <input id="practice" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-gramm="false" data-1p-ignore data-lpignore="true">
+      <button id="practice-clear">Clear</button>
+    </div>
+  </section>
+
+  <section aria-labelledby="set-h">
+    <h2 id="set-h">Which words</h2>
+    <div class="settings">
+      <fieldset><legend>How common</legend>
+        <label><input type="checkbox" id="t1"> Everyday</label>
+        <label><input type="checkbox" id="t2"> Familiar</label>
+        <label><input type="checkbox" id="t3"> Unusual</label>
+      </fieldset>
+      <fieldset><legend>Part of speech</legend>
+        <label><input type="checkbox" id="n"> Nouns</label>
+        <label><input type="checkbox" id="v"> Verbs</label>
+        <label><input type="checkbox" id="a"> Adjectives</label>
+        <label><input type="checkbox" id="r"> Adverbs</label>
+      </fieldset>
+      <fieldset><legend>Letters per word</legend>
+        <label>From <select id="min"></select></label>
+        <label>to <select id="max"></select></label>
+      </fieldset>
+      <fieldset><legend>Words at a time</legend>
+        <input id="batch" type="number" inputmode="numeric" min="1" max="200" aria-label="Words at a time">
+      </fieldset>
+    </div>
+    <p id="pool" class="muted" role="status"></p>
+  </section>
+
+  <p class="muted foot">Everything happens in your browser. Nothing you pick or type is sent or saved. Word list from SCOWL and WordNet (<a href="LICENSES.txt">licenses</a>).</p>
+</main>
+<script src="words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
