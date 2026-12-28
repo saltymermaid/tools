@@ -24,3 +24,8 @@ Word Picker uses `crypto.getRandomValues`, and saves only its settings in localS
 never a word or password.
 
 Preview: `python3 -m http.server 8091`. Deploy: `npx wrangler@4 deploy`.
+
+## License
+
+[MIT](LICENSE), except the word list (`words/LICENSES.txt`) and the fonts (`fonts/LICENSE-*.txt`), which keep
+their own licenses.
